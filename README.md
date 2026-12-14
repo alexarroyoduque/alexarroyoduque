@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Alex! 👋
 
-<!--
-**alexarroyoduque/alexarroyoduque** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a front-end developer with a passion for video games.
+I've developed experimental projects and ROM hacks, exploring new ways to improve classic games.
 
-Here are some ideas to get you started:
+## ROM hacking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Castlevania: Harmony of Dissonance
+- [REharmonized](https://www.romhacking.net/hacks/9975)
+- [luckyJuste](https://www.romhacking.net/hacks/10165)
+- [Spanish translation](https://www.romhacking.net/translations/7794)
+
+### Gradius Advance (in development)
+- REharmonized VRC6
+- REharmonized Arranged
+
+### Yu-Gi-Oh! The Eternal Duelist Soul
+- [Yuggidrasil Spanish translation](https://www.romhacking.net/translations/8086)
+
+### SNK vs. Capcom Card Fighters
+- NEO-UX (in development)
+- Spanish translation (in development)
+
+## More projects
+
+- Check out my [portfolio](https://alexarroyoduque.github.io).
+
+## Find me on
+
+- [Patreon](https://www.patreon.com/cw/AlexArroyoDuque)
+- [YouTube](https://www.youtube.com/channel/UCKRRJ1n5f-pXIraxYd0FTEA)
+- [Twitter / X](https://x.com/AlexArroyoDuque)
