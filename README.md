@@ -10,12 +10,11 @@ I've developed experimental projects and ROM hacks, exploring new ways to improv
 - [luckyJuste](https://www.romhacking.net/hacks/10165)
 - [Spanish translation](https://www.romhacking.net/translations/7794)
 
-### Gradius Advance (in development)
-- REharmonized VRC6
-- REharmonized Arranged
-
 ### Yu-Gi-Oh! The Eternal Duelist Soul
 - [Yuggidrasil Spanish translation](https://www.romhacking.net/translations/8086)
+
+### Gradius Advance / Galaxies / Generation
+- REharmonized VRC6 & ARRANGED (in development)
 
 ### SNK vs. Capcom Card Fighters
 - NEO-UX (in development)
