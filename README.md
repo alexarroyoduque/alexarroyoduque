@@ -6,9 +6,7 @@ I've developed experimental projects and ROM hacks, exploring new ways to improv
 ### ROM hacking
 
 #### Castlevania: Harmony of Dissonance
-- [REharmonized](https://www.romhacking.net/hacks/9975)
-- [luckyJuste](https://www.romhacking.net/hacks/10165)
-- [Spanish translation](https://www.romhacking.net/translations/7794)
+- [REharmonized](https://www.romhacking.net/hacks/9975), [luckyJuste](https://www.romhacking.net/hacks/10165), [Spanish translation](https://www.romhacking.net/translations/7794)
 
 #### Yu-Gi-Oh! The Eternal Duelist Soul
 - [Yuggidrasil Spanish translation](https://www.romhacking.net/translations/8086)
@@ -17,7 +15,7 @@ I've developed experimental projects and ROM hacks, exploring new ways to improv
 - REharmonized VRC6 & ARRANGED (in development)
 
 #### SNK vs. Capcom Card Fighters
-- NEO-UX (in development)
+- [NEO-UX](https://www.romhacking.net/hacks/10655)
 - Spanish translation (in development)
 
 ### More projects
